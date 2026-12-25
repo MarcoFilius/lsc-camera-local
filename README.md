@@ -28,7 +28,7 @@ and camera-side firmware intervention are outside this repository's scope.
 
 The [original IPB217 project](https://github.com/MarcoFilius/lsc-ipb217-local)
 remains a standalone fallback. Stop the old bridge before starting this one.
-Keep private device data, credentials and recovery material out of Git.
+Keep device data, credentials and recovery material out of Git.
 
 The app is intended for trusted local networks. No public remote access or
 port forwarding is supported. It uses source-IP routing and local MQTT,
@@ -36,19 +36,22 @@ not a public authenticated Internet service.
 
 ## Install
 
-After the repository is made available, add
-https://github.com/MarcoFilius/lsc-camera-local as a Home Assistant app-store
-repository and install **LSC Camera Bridge**. For testing on a private
-checkout, use the local app directory method in the installation guide.
-Configure your own local addresses and MQTT credentials privately.
+Add https://github.com/MarcoFilius/lsc-camera-local as a Home Assistant
+app-store repository and install **LSC Camera Bridge**. Alternatively,
+use the local app directory method in the [installation guide](docs/INSTALL.md).
+Configure your own local addresses and MQTT credentials in Home Assistant.
 
-The first beta must pass a clean HA installation before publication. No
-full two-way speech, wake-on-demand, emergency long recording or mains
-camera integration in this version.
+This is a beta. Installation directly from the GitHub repository still
+needs end-to-end validation. Full two-way speech, wake-on-demand, emergency
+long recording and mains camera integration are not included in this version.
 
 ## Maintainers
 
 The [publication guide](docs/MAINTAINERS.md) describes the repository
-structure, review and release process. Project software is MIT-licensed;
-see [third-party notices](THIRD-PARTY-NOTICES.md). No affiliation with LSC,
-Action, Tuya or Home Assistant.
+structure, review and release process.
+
+## License
+
+Project software is released under the [MIT License](LICENSE). See
+[third-party notices](THIRD-PARTY-NOTICES.md) for dependency information.
+No affiliation with LSC, Action, Tuya or Home Assistant.

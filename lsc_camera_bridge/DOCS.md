@@ -8,7 +8,7 @@ Reserve a separate usable private IPv4 address for HAOS and each camera, on a pr
 
 ## 2. Install one app
 
-Add https://github.com/MarcoFilius/lsc-camera-local in the app store repository dialog (Settings > Apps > Install app > Repositories; UI names differ by HA version). Install **LSC Camera Bridge** when the repository is published. For a private checkout, copy the complete lsc_camera_bridge folder into the local HAOS app directory (/addons/), then reload the app store. No public release is available yet. Do not run old IPB217 or IPC271 bridges simultaneously: the same camera-facing ports and legacy MQTT device/client IDs are preserved.
+Add https://github.com/MarcoFilius/lsc-camera-local in the app store repository dialog (Settings > Apps > Install app > Repositories; UI names differ by HA version). Install **LSC Camera Bridge**. Alternatively, copy the complete lsc_camera_bridge folder into the local HAOS app directory (/addons/), then reload the app store. This is beta software; a clean repository-based install still needs validation. Do not run old IPB217 or IPC271 bridges simultaneously: the same camera-facing ports and legacy MQTT device/client IDs are preserved.
 
 Before replacing a legacy app, let both cameras sleep, confirm no queued or granted save remains, privately back up the old add-ons/configuration, stop them and disable their auto-start. Do not uninstall them until the beta is validated. A repository-installed app has its own persistent app data even if the upstream slug text matches an old local app. Settings, queued jobs, cached telemetry and wake observation state are not automatically migrated. Native persisted settings are reported on fresh wake. Existing recording directories remain in HA Media.
 
