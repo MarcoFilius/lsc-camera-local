@@ -1,0 +1,198 @@
+{
+  "devices/IPB217/enrollment/param/SD/provision_probe/ipb217_param_cli_patch_arm": {
+    "kind": "ARM helper",
+    "sha256": "b8704144bfcee82257c97b46c01080dca12e6e35d6f1b16b24d6326a048a62ed"
+  },
+  "devices/IPB217/enrollment/param/SD/provision_probe/ipb217_param_expected_arm": {
+    "kind": "ARM helper",
+    "sha256": "a8248eebb4865f028b96d6af3a3ef5ca81d8abfd67d35055daa757c2d1668c2a"
+  },
+  "devices/IPB217/enrollment/param/SD/provision_probe/ipb217_param_state_arm": {
+    "kind": "ARM helper",
+    "sha256": "64a03f79272c8d589abc40a0496747e755ca416442baddc9e82957418134cce7"
+  },
+  "devices/IPB217/enrollment/param/SD/provision_probe/ipb217_ram_state_arm": {
+    "kind": "ARM helper",
+    "sha256": "a714045f3e82b32cd33c062e99bfbf89f76e26c8738c40631945be321087fe5b"
+  },
+  "devices/IPB217/enrollment/sdk/SD_TEMPLATE/provision_probe/ipb217_ram_state_arm": {
+    "kind": "ARM helper",
+    "sha256": "a714045f3e82b32cd33c062e99bfbf89f76e26c8738c40631945be321087fe5b"
+  },
+  "devices/IPB217/source/read_status_arm.v233": {
+    "kind": "ARM helper",
+    "sha256": "20cf329fa33fcdba1b1e60be0fd63fdac7d6f8ce00d2d28a35f021879de32b20"
+  },
+  "devices/IPB217/template/SD/boot_byte_arm": {
+    "kind": "ARM helper",
+    "sha256": "69eb20bb5dba42287b695da7bb1c7b9f21747bd2532f9a3da2275f2eef453a0e"
+  },
+  "devices/IPB217/template/SD/read_boot_arm": {
+    "kind": "ARM helper",
+    "sha256": "20cf329fa33fcdba1b1e60be0fd63fdac7d6f8ce00d2d28a35f021879de32b20"
+  },
+  "devices/IPB217/template/SD/receiver_arm": {
+    "kind": "ARM helper",
+    "sha256": "54dabde6f1b24ae3b136871384d9673b0b226348d8d7a28c580e8ece0a085dad"
+  },
+  "devices/IPB217/template/SD/receiver_v30_arm": {
+    "kind": "ARM helper",
+    "sha256": "90d1e8d7f618b9938a5737fbb9fe47403415f3967c78ff9d05abb4e09462dec5"
+  },
+  "devices/IPB217/template/SD/ring_byte_arm": {
+    "kind": "ARM helper",
+    "sha256": "78cb5b1c163512c2094d2085cacc8a71a4997724b6f3a6d6563ed38e672d2a64"
+  },
+  "devices/IPB217/template/SD/stream_arm": {
+    "kind": "ARM helper",
+    "sha256": "3ed67a08f79b49fe42c465ad1f3b3a60ed8a525993949fa77146c62131e6aec5"
+  },
+  "devices/IPB217/template/SD/stream_v30_arm": {
+    "kind": "ARM helper",
+    "sha256": "a2193382d478f82216061ebd6bb287c1c935098befebd101284f1e23417b281a"
+  },
+  "devices/IPB217/template/SD/v28_client_arm": {
+    "kind": "ARM helper",
+    "sha256": "c5368688720f23732d735f73b310533e675fe78051832224b4da7bd5272e373b"
+  },
+  "devices/IPB217/template/SD/v28_deep_arm": {
+    "kind": "ARM helper",
+    "sha256": "9ec867337d6bcbe463d9a1db330ebe1b004befe6aa3ee3a2efc8a1c26d24815e"
+  },
+  "devices/IPB217/template/SD/v28_ready_arm": {
+    "kind": "ARM helper",
+    "sha256": "db2686225c91e6b1476b5ee702261edfba0e4be2fc9e6553095f883eb0d5f2ed"
+  },
+  "devices/IPB217/template/SD/v28_sleep_arm": {
+    "kind": "ARM helper",
+    "sha256": "9c573da4da498f38eba3e683356b1f4dc3cf698d97589c39a8143cf39400e097"
+  },
+  "devices/IPB217/template/SD/v30_hold_arm": {
+    "kind": "ARM helper",
+    "sha256": "ce75312c1f6f95aedae18fdf3ea5a7f569a54ec791c5c52b8dd3bf05e984cf76"
+  },
+  "devices/IPB217/template/SD/v30_pref_arm": {
+    "kind": "ARM helper",
+    "sha256": "029728561709fe3869aac7a01265147578552dc56e130b7dde37a95dd174e5a0"
+  },
+  "devices/IPB217/template/SD/v33_battery_arm": {
+    "kind": "ARM helper",
+    "sha256": "4d0b77fbb781163408edb15dfeae4e16b756f2b44c556a484d351ab78802121b"
+  },
+  "devices/IPB217/template/SD/v352_0_1_arm": {
+    "kind": "ARM helper",
+    "sha256": "116fd831796ff18be20c78ffe7a6010578a607c54e387834954eec526239b0f1"
+  },
+  "devices/IPB217/template/SD/v352_0_2_arm": {
+    "kind": "ARM helper",
+    "sha256": "09070069cb95b3c345cd259e313c6603ce939c399919d3f083822077c4878faa"
+  },
+  "devices/IPB217/template/SD/v352_1_0_arm": {
+    "kind": "ARM helper",
+    "sha256": "0958b7004b41405572562090aca02fbb8155c3ef4a32492fd3c0c6c753fdb759"
+  },
+  "devices/IPB217/template/SD/v352_1_2_arm": {
+    "kind": "ARM helper",
+    "sha256": "7bdce35ef223d379590168baea0258793910852444aba459a9b04d04abc68197"
+  },
+  "devices/IPB217/template/SD/v352_2_0_arm": {
+    "kind": "ARM helper",
+    "sha256": "526a6fb5c4ae4afa7cbdadef256c4bf607b4d1d3cc1ae5024f2ac6e1f519c3c6"
+  },
+  "devices/IPB217/template/SD/v352_2_1_arm": {
+    "kind": "ARM helper",
+    "sha256": "51c051aa526160d230faa7a898f39ce7c3a4d2c484d8e9466d07909e04326177"
+  },
+  "devices/IPB217/template/SD/v35_pir_arm": {
+    "kind": "ARM helper",
+    "sha256": "f20fee5b4452ad8938e97b6a74efa8483a332a264088416db58395e2c0ea229d"
+  },
+  "devices/IPB217/template/SD/v371_osd_arm": {
+    "kind": "ARM helper",
+    "sha256": "90e2e11a964de4fe1865e8606d1b39ceacb35a9ad71a6022f899bcf97047ca49"
+  },
+  "devices/IPB217/template/SD/v37_visual_arm": {
+    "kind": "ARM helper",
+    "sha256": "b152ee3cd066ca840758c097c9fdf4e939f04cae6a790ebda30875b3650e2d3f"
+  },
+  "devices/IPC271/SD/provision_probe/ipc271_battery_arm": {
+    "kind": "ARM helper",
+    "sha256": "27f08911e7a4ef91016af56001907f7e1498fe8f935a11e1c7c03974a6fa2027"
+  },
+  "devices/IPC271/SD/provision_probe/ipc271_camera_flash_read_arm": {
+    "kind": "ARM helper",
+    "sha256": "c4da3076bcaae94a7a1c486e808b4115e0e7b2971e4ec80b5b37373345a3d90e"
+  },
+  "devices/IPC271/SD/provision_probe/ipc271_camera_ram_read_arm": {
+    "kind": "ARM helper",
+    "sha256": "8cd295e6516279b088c73f55da5087200ca88887dc23110c4879d2c27f242de0"
+  },
+  "devices/IPC271/SD/provision_probe/ipc271_cfg_expected_arm": {
+    "kind": "ARM helper",
+    "sha256": "7483c405451da637962b856733432f68b9946138f1b16db31f3b030f8b282d6d"
+  },
+  "devices/IPC271/SD/provision_probe/ipc271_cfg_patch_arm": {
+    "kind": "ARM helper",
+    "sha256": "207dea96ec8a3ad4575667a70dcf915acfd9ff1ddb158659cf6f9281086f6f3d"
+  },
+  "devices/IPC271/SD/provision_probe/ipc271_cfg_precheck_arm": {
+    "kind": "ARM helper",
+    "sha256": "00f1ca813151795dda3dbd9689f1f08746c5bb8c4074c4b051c2a1fb5c1f0ad8"
+  },
+  "devices/IPC271/SD/provision_probe/ipc271_cfg_sync_arm": {
+    "kind": "ARM helper",
+    "sha256": "49ec201f34b67c40c64116c63b4a2425465bd18a877054ecdac59f04a0cbd541"
+  },
+  "devices/IPC271/SD/provision_probe/ipc271_hold_arm": {
+    "kind": "ARM helper",
+    "sha256": "957d154bf63297b899a51e778b7f5f40fbec735c5c3eaac5f2e6283c2789a0e8"
+  },
+  "devices/IPC271/SD/provision_probe/ipc271_hold_pref_arm": {
+    "kind": "ARM helper",
+    "sha256": "8c2352314fef16c1cdfaba248493968265463895faa4e9de9362e3769d8e1821"
+  },
+  "devices/IPC271/SD/provision_probe/ipc271_mcu_mode_arm": {
+    "kind": "ARM helper",
+    "sha256": "f0370d038d2e32dddbde9bf168ba7250c8b94fbd5c0d6dd5b66f4c6529449805"
+  },
+  "devices/IPC271/SD/provision_probe/ipc271_speaker_arm": {
+    "kind": "ARM helper",
+    "sha256": "90d1e8d7f618b9938a5737fbb9fe47403415f3967c78ff9d05abb4e09462dec5"
+  },
+  "devices/IPC271/SD/provision_probe/ipc271_stream_2m_arm": {
+    "kind": "ARM helper",
+    "sha256": "b955d86540149d3c5428a691aad30c19662d751563545afeef5f5863d7134588"
+  },
+  "devices/IPC271/SD/provision_probe/ipc271_stream_arm": {
+    "kind": "ARM helper",
+    "sha256": "2611c03c1446a3c6ab20ad11be9f5a8a253f3d86792938bca1b4177563eef9a8"
+  },
+  "devices/IPC271/research/IPC271-cloudless-sdk-direct-v1.5/source/read_status_arm.v233": {
+    "kind": "ARM helper",
+    "sha256": "20cf329fa33fcdba1b1e60be0fd63fdac7d6f8ce00d2d28a35f021879de32b20"
+  },
+  "devices/IPC271/research/IPC271-cloudless-sdk-state-v1.0/source/read_status_arm.v233": {
+    "kind": "ARM helper",
+    "sha256": "20cf329fa33fcdba1b1e60be0fd63fdac7d6f8ce00d2d28a35f021879de32b20"
+  },
+  "devices/IPC271/research/IPC271-cloudless-wifi-v1.0/source/read_status_arm.v233": {
+    "kind": "ARM helper",
+    "sha256": "20cf329fa33fcdba1b1e60be0fd63fdac7d6f8ce00d2d28a35f021879de32b20"
+  },
+  "devices/IPC271/source/read_status_arm.v233": {
+    "kind": "ARM helper",
+    "sha256": "20cf329fa33fcdba1b1e60be0fd63fdac7d6f8ce00d2d28a35f021879de32b20"
+  },
+  "devices/IPC271/source/receiver_v30_arm.original": {
+    "kind": "ARM helper",
+    "sha256": "90d1e8d7f618b9938a5737fbb9fe47403415f3967c78ff9d05abb4e09462dec5"
+  },
+  "devices/IPC271/source/stream_v30_arm.original": {
+    "kind": "ARM helper",
+    "sha256": "a2193382d478f82216061ebd6bb287c1c935098befebd101284f1e23417b281a"
+  },
+  "lsc_camera_bridge/doorbell/test.alaw": {
+    "kind": "Synthetic A-law test tone",
+    "sha256": "825f4afe42c5977d26622f2dab6595470915be29a0ef9c65a1a409c5dba065da"
+  }
+}
