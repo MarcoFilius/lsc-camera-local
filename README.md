@@ -10,7 +10,9 @@ ship firmware or provide an initial camera-side installation.
 | --- | --- |
 | [IPB217 doorbell](devices/IPB217/README.md) | Tested with an existing compatible local integration |
 | [IPC271 solar camera](devices/IPC271/README.md) | Tested simultaneously with the IPB217 |
-| Additional IPC271 cameras | Host-tested routing; additional physical units not yet verified |
+| [Additional IPC271 cameras](devices/IPC271/README.md) | Host-tested routing; additional physical units not yet verified |
+| [IPC202KS3 (3 MP)](https://github.com/MarcoFilius/LSC-IPC202KS3) | Separate local camera project; not integrated into this bridge yet |
+| [IPC202KS3 AV130L (2K dual-band)](https://github.com/MarcoFilius/LSC-IPC202KS3-AV130L) | Separate local camera project; not integrated into this bridge yet |
 | Other models | Not supported yet |
 
 - Local H.264 video, audio, WebRTC live viewing, and HA Media recordings.
