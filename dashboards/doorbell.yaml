@@ -1,0 +1,90 @@
+title: LSC Doorbell
+views:
+- title: Doorbell
+  path: doorbell
+  icon: mdi:doorbell-video
+  type: masonry
+  cards:
+  - type: conditional
+    conditions:
+    - condition: state
+      entity: binary_sensor.lsc_ipb217_stream
+      state: 'on'
+    card:
+      type: iframe
+      url: http://192.168.50.10:28889/doorbell-live?muted=false&controls=true
+      aspect_ratio: '16:9'
+      allow: autoplay; fullscreen
+  - type: conditional
+    conditions:
+    - condition: state
+      entity: binary_sensor.lsc_ipb217_stream
+      state_not: 'on'
+    card:
+      type: markdown
+      title: Doorbell standby
+      content: No live media is arriving. Trigger a motion wake or ring the doorbell.
+        If Media receiving is unavailable, check the bridge.
+  - type: picture-entity
+    entity: image.lsc_ipb217_ring_snapshot
+    name: Last doorbell ring
+    show_state: true
+    show_name: true
+    tap_action:
+      action: more-info
+  - type: entities
+    title: Doorbell events
+    show_header_toggle: false
+    entities:
+    - entity: binary_sensor.lsc_ipb217_stream
+      name: Media receiving
+    - entity: event.lsc_ipb217_ring
+      name: Last ring
+    - entity: event.lsc_ipb217_wake
+      name: Last wake
+  - type: conditional
+    conditions:
+    - condition: state
+      entity: binary_sensor.lsc_ipb217_stream
+      state: 'on'
+    card:
+      type: entities
+      title: Audio
+      show_header_toggle: false
+      entities:
+      - entity: button.lsc_ipb217_speaker_test
+        name: Play test tones
+  - type: entities
+    title: Battery
+    show_header_toggle: false
+    entities:
+    - entity: sensor.lsc_ipb217_battery
+      name: Battery level
+    - entity: sensor.lsc_ipb217_battery_voltage
+      name: Battery voltage
+    - entity: sensor.lsc_ipb217_battery_power
+      name: Power status
+    - entity: sensor.lsc_ipb217_battery_updated
+      name: Last battery update
+  - type: entities
+    title: PIR sensitivity
+    show_header_toggle: false
+    entities:
+    - entity: select.lsc_ipb217_pir_sensitivity
+    - entity: sensor.lsc_ipb217_pir_reported
+    - entity: sensor.lsc_ipb217_pir_status
+  - type: entities
+    title: Motion recording
+    show_header_toggle: false
+    entities:
+    - entity: select.lsc_ipb217_capture_window
+      name: PIR recording window (seconds)
+    - entity: sensor.lsc_ipb217_capture_applied
+    - entity: sensor.lsc_ipb217_capture_status
+  - type: entities
+    title: Timestamp
+    show_header_toggle: false
+    entities:
+    - entity: select.lsc_ipb217_watermark_mode
+    - entity: sensor.lsc_ipb217_watermark_reported
+    - entity: sensor.lsc_ipb217_visual_status

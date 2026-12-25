@@ -1,0 +1,40 @@
+logLevel: info
+rtsp: true
+rtspAddress: :28554
+rtspTransports: [tcp]
+rtmp: false
+hls: false
+webrtc: false
+srt: false
+moq: false
+api: false
+metrics: false
+pprof: false
+authMethod: internal
+authInternalUsers:
+  - user: any
+    ips: [127.0.0.1, "::1"]
+    permissions:
+      - action: publish
+        path: doorbell
+      - action: publish
+        path: doorbell-live
+      - action: publish
+        path: doorbell-hold
+      - action: api
+  - user: any
+    ips: [127.0.0.1, "::1", 192.168.50.0/24]
+    permissions:
+      - action: read
+        path: doorbell
+      - action: read
+        path: doorbell-live
+      - action: read
+        path: doorbell-hold
+paths:
+  doorbell:
+    source: publisher
+  doorbell-live:
+    source: publisher
+  doorbell-hold:
+    source: publisher
